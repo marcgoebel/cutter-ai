@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Cutter AI – sign-in</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px}</style></head>
+<body><p id="m">Finishing sign-in…</p>
+<script>
+// Instagram requires an https redirect. This page hands the result to the local Cutter AI app on this computer.
+var q = location.search;
+if (q) { location.replace("http://localhost:3456/" + q); }
+else { document.getElementById("m").textContent = "Nothing to do here."; }
+</script></body></html>
